@@ -1,4 +1,3 @@
-package org.example;
 // Class untuk merepresentasikan monster, termasuk milik pengguna atau musuh.
 public class Monster {
     private int level;  // Mulai dari 1
